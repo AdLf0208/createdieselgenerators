@@ -1,0 +1,5 @@
+{
+  "icon": "createdieselgenerators:diesel_engine",
+  "items": [ "createdieselgenerators:diesel_engine", "createdieselgenerators:diesel_bucket" ],
+  "title": "itemGroup.createdieselgenerators.main"
+}
