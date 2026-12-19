@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "type=bottom,waterlogged=false": {
+      "model": "createdieselgenerators:block/chip_wood_slab"
+    },
+    "type=top,waterlogged=false": {
+      "model": "createdieselgenerators:block/chip_wood_slab_top"
+    },
+    "type=double,waterlogged=false": {
+      "model": "createdieselgenerators:block/chip_wood_block"
+    },
+    "type=bottom,waterlogged=true": {
+      "model": "createdieselgenerators:block/chip_wood_slab"
+    },
+    "type=top,waterlogged=true": {
+      "model": "createdieselgenerators:block/chip_wood_slab_top"
+    },
+    "type=double,waterlogged=true": {
+      "model": "createdieselgenerators:block/chip_wood_block"
+    }
+  }
+}

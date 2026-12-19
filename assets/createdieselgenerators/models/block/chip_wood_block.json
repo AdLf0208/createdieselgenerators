@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "createdieselgenerators:block/chip_wood_side",
+    "end": "createdieselgenerators:block/chip_wood_top"
+  }
+}

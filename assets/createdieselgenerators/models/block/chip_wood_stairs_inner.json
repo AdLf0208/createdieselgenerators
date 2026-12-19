@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "createdieselgenerators:block/chip_wood_top",
+    "top": "createdieselgenerators:block/chip_wood_top",
+    "side": "createdieselgenerators:block/chip_wood_side"
+  }
+}

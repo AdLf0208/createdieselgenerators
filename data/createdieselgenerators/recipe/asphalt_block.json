@@ -1,0 +1,18 @@
+{
+  "category": "misc",
+  "key": {
+    "C": "createdieselgenerators:crude_oil_bucket",
+    "S": "minecraft:sand",
+    "G": "minecraft:gravel"
+  },
+  "pattern": [
+    "SSS",
+    "SCG",
+    "GGG"
+  ],
+  "result": {
+    "count": 8,
+    "id": "createdieselgenerators:asphalt_block"
+  },
+  "type": "minecraft:crafting_shaped"
+}

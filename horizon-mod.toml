@@ -1,13 +1,37 @@
 id = "createdieselgenerators"
 name = "Create Diesel Generators"
-version = "0.1.0"
-description = """Create Diesel Generators for Horizon — a clean-room first slice: the normal
-diesel engine as a standalone fuel-burning generator. One axial diesel engine
-block with a 1,000 mB fuel tank (filled with a diesel bucket), burning diesel
-at the upstream rate of 0.05 mB per tick into a Forge Energy buffer, with a
-/cdg readout. Upstream's Create-coupled rotation output, the modular and huge
-engines, oil processing and every other family are not in this slice; see
-notes.md. Ported from Create Diesel Generators 1.21.1-1.3.16 (MIT)."""
+version = "0.1.10"
+description = """Create Diesel Generators for Horizon - a clean-room slice of the three
+diesel engine tiers as standalone fuel-burning generators plus the burner and
+the canister and the oil barrel. Each engine block carries a fluid tank (1,000 mB normal/modular,
+100 mB huge) filled with a fuel bucket (diesel, biodiesel, gasoline, ethanol or
+plant oil), burning at the upstream rate of 0.05 mB per tick into a Forge
+Energy buffer, with a /cdg readout that reports the fuel's exact upstream
+speed/strength row per tier. The burner is a 100 mB fuel tank driven by
+redstone (the kinetic valve is parent-blocked): its heat is (valveOrRedstone +
+1) x the fuel's upstream burner multiplier, with the blaze/lit states and
+comparator output that follow. The canister is upstream's portable 4,000 mB
+fluid tank: its item form keeps its contents when picked up. The oil barrel is
+upstream's 8,000 mB fluid storage block with axis and dyed colour states; it
+and the canister also store crude oil, a non-fuel fluid with its own bucket.
+The lighter is upstream's fuel-carrying ignition tool: a 200 mB item tank that
+opens, ignites on a burnable fluid, lights campfires/candles and places fire,
+one mB per action. The chemical sprayer and its lighter variant are upstream's
+fluid-spraying tools: the same 200 mB tank, one spray per right-click along the
+player's view, hitting the first entity or block face with the fluid's effect
+(a fuel from the lighter variant ignites: 100 fire ticks and 2 in-fire damage;
+every other spray is a plain 0.5 hit) and placing fire on a block face for a
+fiery spray. The cement family is upstream's 16 coloured world fluids: each
+cement bucket places its fluid block and the source hardens (1/30, the upstream
+roll) into the matching concrete. The decorative set is upstream's template-backed
+blocks: asphalt block/slab/stairs (walking 25 % faster, the upstream speed
+factor), chip wood block/beam/slab/stairs, the sheet metal panel (facing, roll
+from the placer's view, waterlogged state) and the andesite girder (x/z/top/bottom
+states), and the jar's asphalt recipe (sand, gravel, a crude-oil bucket -> 8).
+Upstream's
+Create-coupled rotation output, multiblock formation, oil processing and every
+other family are not in this slice; see notes.md. Ported from Create Diesel
+Generators 1.21.1-1.3.16 (MIT)."""
 authors = ["AdLf0208"]
 api = "0.2"
 side = "both"

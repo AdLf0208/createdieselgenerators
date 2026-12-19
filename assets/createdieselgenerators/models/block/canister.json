@@ -1,0 +1,40 @@
+{
+  "textures": {
+    "side": "createdieselgenerators:block/canister_side",
+    "top": "createdieselgenerators:block/canister_top"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        0,
+        2
+      ],
+      "to": [
+        14,
+        16,
+        14
+      ],
+      "faces": {
+        "down": {
+          "texture": "top"
+        },
+        "up": {
+          "texture": "top"
+        },
+        "north": {
+          "texture": "side"
+        },
+        "south": {
+          "texture": "side"
+        },
+        "west": {
+          "texture": "side"
+        },
+        "east": {
+          "texture": "side"
+        }
+      }
+    }
+  ]
+}

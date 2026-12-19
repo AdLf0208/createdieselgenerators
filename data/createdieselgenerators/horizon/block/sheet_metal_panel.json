@@ -1,0 +1,37 @@
+{
+  "template": "minecraft:end_rod",
+  "state_properties": {
+    "roll": {
+      "type": "boolean"
+    },
+    "waterlogged": {
+      "type": "boolean"
+    }
+  },
+  "default_state": {
+    "facing": "up",
+    "roll": "false",
+    "waterlogged": "false"
+  },
+  "properties": {
+    "hardness": 2.0,
+    "explosion_resistance": 6.0,
+    "requires_tool": true,
+    "light": 0,
+    "sounds": "minecraft:netherite_block",
+    "map_color": 22,
+    "occludes": false
+  },
+  "shapes": {
+    "property": "facing",
+    "values": {
+      "down": [[0.0, 0.0, 0.0, 1.0, 0.125, 1.0]],
+      "up": [[0.0, 0.875, 0.0, 1.0, 1.0, 1.0]],
+      "north": [[0.0, 0.0, 0.0, 1.0, 1.0, 0.125]],
+      "south": [[0.0, 0.0, 0.875, 1.0, 1.0, 1.0]],
+      "west": [[0.0, 0.0, 0.0, 0.125, 1.0, 1.0]],
+      "east": [[0.875, 0.0, 0.0, 1.0, 1.0, 1.0]]
+    }
+  },
+  "item": true
+}

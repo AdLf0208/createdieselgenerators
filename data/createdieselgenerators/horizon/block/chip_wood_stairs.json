@@ -1,0 +1,11 @@
+{
+  "template": "minecraft:deepslate_brick_stairs",
+  "properties": {
+    "hardness": 2.0,
+    "explosion_resistance": 3.0,
+    "requires_tool": false,
+    "sounds": "minecraft:oak_planks",
+    "map_color": 13
+  },
+  "item": true
+}
