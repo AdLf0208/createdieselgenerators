@@ -1,0 +1,30 @@
+{
+  "template": "minecraft:furnace",
+  "state_properties": {
+    "axis": {
+      "type": "enum",
+      "values": ["x", "z"]
+    },
+    "blaze": {
+      "type": "enum",
+      "values": ["none", "smouldering", "fading", "kindled", "seething"]
+    }
+  },
+  "default_state": {
+    "axis": "x",
+    "blaze": "none"
+  },
+  "properties": {
+    "hardness": 3.0,
+    "explosion_resistance": 6.0,
+    "requires_tool": true,
+    "sounds": "minecraft:copper_block"
+  },
+  "shapes": {
+    "default": [[0.0625, 0, 0.0625, 0.9375, 0.75, 0.9375]]
+  },
+  "collision_shapes": {
+    "default": [[0.0625, 0, 0.0625, 0.9375, 0.75, 0.9375]]
+  },
+  "item": true
+}

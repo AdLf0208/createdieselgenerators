@@ -1,0 +1,41 @@
+{
+  "textures": {
+    "side": "createdieselgenerators:block/burner_side",
+    "front": "createdieselgenerators:block/burner_front",
+    "top": "createdieselgenerators:block/burner_top"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "side"
+        },
+        "up": {
+          "texture": "top"
+        },
+        "north": {
+          "texture": "side"
+        },
+        "south": {
+          "texture": "front"
+        },
+        "west": {
+          "texture": "side"
+        },
+        "east": {
+          "texture": "side"
+        }
+      }
+    }
+  ]
+}

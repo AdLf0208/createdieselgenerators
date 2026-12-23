@@ -1,0 +1,37 @@
+{
+  "template": "minecraft:stone",
+  "state_properties": {
+    "x": {
+      "type": "boolean"
+    },
+    "z": {
+      "type": "boolean"
+    },
+    "top": {
+      "type": "boolean"
+    },
+    "bottom": {
+      "type": "boolean"
+    }
+  },
+  "default_state": {
+    "x": "false",
+    "z": "false",
+    "top": "false",
+    "bottom": "false"
+  },
+  "properties": {
+    "hardness": 2.0,
+    "explosion_resistance": 6.0,
+    "requires_tool": true,
+    "sounds": "minecraft:netherite_block",
+    "map_color": 21
+  },
+  "shapes": {
+    "default": [[0.375, 0.0, 0.375, 0.625, 1.0, 0.625]]
+  },
+  "collision_shapes": {
+    "default": [[0.375, 0.0, 0.375, 0.625, 1.0, 0.625]]
+  },
+  "item": true
+}

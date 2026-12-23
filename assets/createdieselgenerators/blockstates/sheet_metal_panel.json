@@ -1,0 +1,108 @@
+{
+  "variants": {
+    "facing=up,roll=false,waterlogged=false": {
+      "model": "createdieselgenerators:block/sheet_metal_panel"
+    },
+    "facing=up,roll=false,waterlogged=true": {
+      "model": "createdieselgenerators:block/sheet_metal_panel"
+    },
+    "facing=up,roll=true,waterlogged=false": {
+      "model": "createdieselgenerators:block/sheet_metal_panel"
+    },
+    "facing=up,roll=true,waterlogged=true": {
+      "model": "createdieselgenerators:block/sheet_metal_panel"
+    },
+    "facing=down,roll=false,waterlogged=false": {
+      "model": "createdieselgenerators:block/sheet_metal_panel",
+      "x": 180
+    },
+    "facing=down,roll=false,waterlogged=true": {
+      "model": "createdieselgenerators:block/sheet_metal_panel",
+      "x": 180
+    },
+    "facing=down,roll=true,waterlogged=false": {
+      "model": "createdieselgenerators:block/sheet_metal_panel",
+      "x": 180
+    },
+    "facing=down,roll=true,waterlogged=true": {
+      "model": "createdieselgenerators:block/sheet_metal_panel",
+      "x": 180
+    },
+    "facing=north,roll=false,waterlogged=false": {
+      "model": "createdieselgenerators:block/sheet_metal_panel",
+      "x": 90
+    },
+    "facing=north,roll=false,waterlogged=true": {
+      "model": "createdieselgenerators:block/sheet_metal_panel",
+      "x": 90
+    },
+    "facing=north,roll=true,waterlogged=false": {
+      "model": "createdieselgenerators:block/sheet_metal_panel_horizontal",
+      "x": 90
+    },
+    "facing=north,roll=true,waterlogged=true": {
+      "model": "createdieselgenerators:block/sheet_metal_panel_horizontal",
+      "x": 90
+    },
+    "facing=south,roll=false,waterlogged=false": {
+      "model": "createdieselgenerators:block/sheet_metal_panel",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,roll=false,waterlogged=true": {
+      "model": "createdieselgenerators:block/sheet_metal_panel",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,roll=true,waterlogged=false": {
+      "model": "createdieselgenerators:block/sheet_metal_panel_horizontal",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,roll=true,waterlogged=true": {
+      "model": "createdieselgenerators:block/sheet_metal_panel_horizontal",
+      "x": 90,
+      "y": 180
+    },
+    "facing=east,roll=false,waterlogged=false": {
+      "model": "createdieselgenerators:block/sheet_metal_panel",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,roll=false,waterlogged=true": {
+      "model": "createdieselgenerators:block/sheet_metal_panel",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,roll=true,waterlogged=false": {
+      "model": "createdieselgenerators:block/sheet_metal_panel_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,roll=true,waterlogged=true": {
+      "model": "createdieselgenerators:block/sheet_metal_panel_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "facing=west,roll=false,waterlogged=false": {
+      "model": "createdieselgenerators:block/sheet_metal_panel",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,roll=false,waterlogged=true": {
+      "model": "createdieselgenerators:block/sheet_metal_panel",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,roll=true,waterlogged=false": {
+      "model": "createdieselgenerators:block/sheet_metal_panel_horizontal",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,roll=true,waterlogged=true": {
+      "model": "createdieselgenerators:block/sheet_metal_panel_horizontal",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

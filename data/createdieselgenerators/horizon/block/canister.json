@@ -1,0 +1,43 @@
+{
+  "template": "minecraft:beacon",
+  "state_properties": {
+    "facing": {
+      "type": "enum",
+      "values": ["down", "up", "north", "south", "west", "east"]
+    }
+  },
+  "default_state": {
+    "facing": "north"
+  },
+  "properties": {
+    "hardness": 3.0,
+    "explosion_resistance": 6.0,
+    "requires_tool": true,
+    "sounds": "minecraft:copper_block"
+  },
+  "shapes": {
+    "properties": ["facing"],
+    "values": {
+      "down": [[0.125, 0.0, 0.125, 0.875, 1.0, 0.875]],
+      "up": [[0.125, 0.0, 0.125, 0.875, 1.0, 0.875]],
+      "north": [[0.125, 0.125, 0.0, 0.875, 0.875, 1.0]],
+      "south": [[0.125, 0.125, 0.0, 0.875, 0.875, 1.0]],
+      "west": [[0.0, 0.125, 0.125, 1.0, 0.875, 0.875]],
+      "east": [[0.0, 0.125, 0.125, 1.0, 0.875, 0.875]]
+    },
+    "default": [[0.125, 0.125, 0.0, 0.875, 0.875, 1.0]]
+  },
+  "collision_shapes": {
+    "properties": ["facing"],
+    "values": {
+      "down": [[0.125, 0.0, 0.125, 0.875, 1.0, 0.875]],
+      "up": [[0.125, 0.0, 0.125, 0.875, 1.0, 0.875]],
+      "north": [[0.125, 0.125, 0.0, 0.875, 0.875, 1.0]],
+      "south": [[0.125, 0.125, 0.0, 0.875, 0.875, 1.0]],
+      "west": [[0.0, 0.125, 0.125, 1.0, 0.875, 0.875]],
+      "east": [[0.0, 0.125, 0.125, 1.0, 0.875, 0.875]]
+    },
+    "default": [[0.125, 0.125, 0.0, 0.875, 0.875, 1.0]]
+  },
+  "item": true
+}

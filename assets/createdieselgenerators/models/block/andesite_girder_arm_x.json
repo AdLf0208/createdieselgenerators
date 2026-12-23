@@ -1,0 +1,39 @@
+{
+  "textures": {
+    "all": "createdieselgenerators:block/andesite_girder"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        6,
+        6
+      ],
+      "to": [
+        16,
+        10,
+        10
+      ],
+      "faces": {
+        "down": {
+          "texture": "all"
+        },
+        "up": {
+          "texture": "all"
+        },
+        "north": {
+          "texture": "all"
+        },
+        "south": {
+          "texture": "all"
+        },
+        "west": {
+          "texture": "all"
+        },
+        "east": {
+          "texture": "all"
+        }
+      }
+    }
+  ]
+}

@@ -1,5 +1,16 @@
 {
   "values": [
-    "createdieselgenerators:diesel_engine"
+    "createdieselgenerators:diesel_engine",
+    "createdieselgenerators:large_diesel_engine",
+    "createdieselgenerators:huge_diesel_engine",
+    "createdieselgenerators:burner",
+    "createdieselgenerators:canister",
+    "createdieselgenerators:oil_barrel",
+    "createdieselgenerators:asphalt_block",
+    "createdieselgenerators:asphalt_slab",
+    "createdieselgenerators:asphalt_stairs",
+    "createdieselgenerators:andesite_girder",
+    "createdieselgenerators:sheet_metal_panel",
+    "createdieselgenerators:chemical_turret"
   ]
 }

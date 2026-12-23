@@ -1,0 +1,424 @@
+{
+  "variants": {
+    "axis=x,blaze=none,facing=south,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=smouldering,facing=south,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=fading,facing=south,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=kindled,facing=south,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=seething,facing=south,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=z,blaze=none,facing=south,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=smouldering,facing=south,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=fading,facing=south,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=kindled,facing=south,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=seething,facing=south,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=x,blaze=none,facing=south,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=smouldering,facing=south,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=fading,facing=south,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=kindled,facing=south,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=seething,facing=south,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=z,blaze=none,facing=south,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=smouldering,facing=south,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=fading,facing=south,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=kindled,facing=south,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=seething,facing=south,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=x,blaze=none,facing=west,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=smouldering,facing=west,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=fading,facing=west,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=kindled,facing=west,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=seething,facing=west,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=z,blaze=none,facing=west,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=smouldering,facing=west,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=fading,facing=west,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=kindled,facing=west,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=seething,facing=west,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=x,blaze=none,facing=west,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=smouldering,facing=west,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=fading,facing=west,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=kindled,facing=west,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=seething,facing=west,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=z,blaze=none,facing=west,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=smouldering,facing=west,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=fading,facing=west,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=kindled,facing=west,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=seething,facing=west,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=x,blaze=none,facing=north,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=smouldering,facing=north,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=fading,facing=north,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=kindled,facing=north,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=seething,facing=north,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=z,blaze=none,facing=north,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=smouldering,facing=north,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=fading,facing=north,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=kindled,facing=north,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=seething,facing=north,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=x,blaze=none,facing=north,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=smouldering,facing=north,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=fading,facing=north,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=kindled,facing=north,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=seething,facing=north,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=z,blaze=none,facing=north,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=smouldering,facing=north,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=fading,facing=north,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=kindled,facing=north,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=seething,facing=north,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=x,blaze=none,facing=east,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=smouldering,facing=east,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=fading,facing=east,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=kindled,facing=east,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=seething,facing=east,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=z,blaze=none,facing=east,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=smouldering,facing=east,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=fading,facing=east,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=kindled,facing=east,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=seething,facing=east,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=x,blaze=none,facing=east,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=smouldering,facing=east,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=fading,facing=east,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=kindled,facing=east,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=seething,facing=east,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=z,blaze=none,facing=east,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=smouldering,facing=east,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=fading,facing=east,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=kindled,facing=east,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=seething,facing=east,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=x,blaze=none,facing=up,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=smouldering,facing=up,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=fading,facing=up,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=kindled,facing=up,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=seething,facing=up,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=z,blaze=none,facing=up,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=smouldering,facing=up,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=fading,facing=up,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=kindled,facing=up,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=seething,facing=up,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=x,blaze=none,facing=up,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=smouldering,facing=up,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=fading,facing=up,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=kindled,facing=up,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=seething,facing=up,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=z,blaze=none,facing=up,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=smouldering,facing=up,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=fading,facing=up,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=kindled,facing=up,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=seething,facing=up,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=x,blaze=none,facing=down,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=smouldering,facing=down,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=fading,facing=down,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=kindled,facing=down,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=seething,facing=down,lit=false": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=z,blaze=none,facing=down,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=smouldering,facing=down,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=fading,facing=down,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=kindled,facing=down,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=seething,facing=down,lit=false": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=x,blaze=none,facing=down,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=smouldering,facing=down,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=fading,facing=down,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=kindled,facing=down,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=x,blaze=seething,facing=down,lit=true": {
+      "model": "createdieselgenerators:block/burner",
+      "y": 90
+    },
+    "axis=z,blaze=none,facing=down,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=smouldering,facing=down,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=fading,facing=down,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=kindled,facing=down,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    },
+    "axis=z,blaze=seething,facing=down,lit=true": {
+      "model": "createdieselgenerators:block/burner"
+    }
+  }
+}

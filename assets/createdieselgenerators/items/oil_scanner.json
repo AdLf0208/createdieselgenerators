@@ -1,0 +1,41 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "createdieselgenerators:oil_scanner_state",
+    "scale": 1.0,
+    "entries": [
+      {
+        "threshold": 0.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "createdieselgenerators:item/oil_scanner_rotating"
+        }
+      },
+      {
+        "threshold": 1.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "createdieselgenerators:item/oil_scanner_none"
+        }
+      },
+      {
+        "threshold": 2.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "createdieselgenerators:item/oil_scanner_medium"
+        }
+      },
+      {
+        "threshold": 3.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "createdieselgenerators:item/oil_scanner_high"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "createdieselgenerators:item/oil_scanner_rotating"
+    }
+  }
+}
